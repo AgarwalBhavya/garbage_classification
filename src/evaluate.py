@@ -3,8 +3,8 @@ from torchvision import models
 from sklearn.metrics import classification_report, confusion_matrix
 import seaborn as sns
 import matplotlib.pyplot as plt
-from dataset import get_dataloaders
-import numpy as np
+from src.dataset import get_dataloaders
+
 
 def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -12,12 +12,12 @@ def main():
     # Load model
     model = models.resnet18(weights=None)  # updated to avoid warning
     model.fc = torch.nn.Linear(model.fc.in_features, 6)  # adjust class count
-    model.load_state_dict(torch.load("garbage_classifier.pth"))
+    model.load_state_dict(torch.load("../results/garbage_classifier.pth"))
     model = model.to(device)
     model.eval()
 
     # Load val loader
-    _, val_loader, class_names = get_dataloaders(data_dir="data_split")
+    _, val_loader, class_names = get_dataloaders(data_dir="../data_split")
 
     all_preds = []
     all_labels = []

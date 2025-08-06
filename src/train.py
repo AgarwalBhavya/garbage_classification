@@ -2,13 +2,13 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 from torchvision import models
-from dataset import get_dataloaders
+from src.dataset import get_dataloaders
 
 
 def main():
     # 1. Get dataloaders
     train_loader, val_loader, class_names = get_dataloaders(
-        data_dir="data_split",
+        data_dir="../data_split",
         batch_size=32,
         image_size=224
     )
@@ -79,7 +79,7 @@ def main():
         )
 
     # Save model
-    torch.save(model.state_dict(), "garbage_classifier.pth")
+    torch.save(model.state_dict(), "../results/garbage_classifier.pth")
     print("Model saved as garbage_classifier.pth")
 
 

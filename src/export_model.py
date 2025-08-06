@@ -1,10 +1,9 @@
 import torch
 from torchvision import models
 
-# Load model
 model = models.resnet18(pretrained=False)
-model.fc = torch.nn.Linear(model.fc.in_features, 6)  # update class count
-model.load_state_dict(torch.load("garbage_classifier.pth"))
+model.fc = torch.nn.Linear(model.fc.in_features, 6)
+model.load_state_dict(torch.load("../results/garbage_classifier.pth"))
 model.eval()
 
 # Dummy input

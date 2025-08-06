@@ -2,8 +2,8 @@ from sklearn.model_selection import train_test_split
 import os
 import shutil
 
-DATASET_DIR = r"C:\Bhavya\Internships\Files\garbage_classification"
-OUTPUT_DIR = "data_split"
+DATASET_DIR = r"/"
+OUTPUT_DIR = "../data_split"
 SPLIT_RATIO = 0.2  # 20% validation
 
 os.makedirs(os.path.join(OUTPUT_DIR, "train"), exist_ok=True)

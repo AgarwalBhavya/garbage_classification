@@ -1,10 +1,10 @@
-# 🗑️ Garbage Classification Using CNN
+### Garbage Classification Using CNN
 
 This project is a Convolutional Neural Network (CNN)-based image classification model to identify types of garbage (e.g., plastic, paper, glass, etc.) using a custom dataset. The goal is to automate waste segregation using AI.
 
 ---
 
-## 📁 Project Structure
+### Project Structure
 
 garbage_classification/
 │
@@ -86,6 +86,6 @@ This project was developed for educational purposes to demonstrate the applicati
 
 ### Contact
 Author: Bhavya Agarwal
-LinkedIn: [Your Profile]
+LinkedIn: [http://www.linkedin.com/in/bhavya-agarwal-5ba858275]
 Email: [agarwal.bhavya2204@gmail.com]
 

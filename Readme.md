@@ -3,6 +3,8 @@
 This project is a Convolutional Neural Network (CNN)-based image classification model to identify types of garbage (e.g., plastic, paper, glass, etc.) using a custom dataset. The goal is to automate waste segregation using AI.
 
 ---
+### Dataset link
+https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification/data
 
 ### Project Structure
 
