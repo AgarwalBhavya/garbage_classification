@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 from torchvision import models
-from src.dataset import get_dataloaders
+from dataset import get_dataloaders
 
 
 def main():
